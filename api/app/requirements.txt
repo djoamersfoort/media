@@ -9,7 +9,7 @@ PyJWT~=2.15.1
 requests~=2.34.2
 pycryptodome~=3.23.0
 python-multipart~=0.0.32
-baize~=0.23.1
+baize~=0.24.0
 alembic~=1.20.1
 pillow~=13.0.0
 pytest-asyncio==1.4.1.post1
